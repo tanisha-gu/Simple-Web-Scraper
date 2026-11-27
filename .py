@@ -1,9 +1,10 @@
+#import liberary 
 import requests
 from bs4 import BeautifulSoup
 import csv
 import time
 import random
-
+#quotes url
 def scrape_quotes(url):
     """Scrape quotes from a given URL"""
     quotes_data = []
