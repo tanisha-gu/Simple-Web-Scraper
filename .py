@@ -56,7 +56,7 @@ def scrape_quotes(url):
             break
     
     return quotes_data
-
+#save to csv
 def save_to_csv(data, filename):
     """Save scraped data to CSV file"""
     if not data:
